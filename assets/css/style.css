@@ -429,6 +429,20 @@ h3 { font-size: 1.25rem; font-weight: 700; line-height: 1.3; }
 }
 .value-card > * { position: relative; z-index: 1; }
 
+/* ---------- Roadmap / phase badges ---------- */
+.phase-badge {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  margin-bottom: 0.75rem;
+}
+.phase-badge.active { background: rgba(234,88,12,0.15); color: var(--accent-600); }
+.phase-badge.next { background: var(--slate-100); color: var(--slate-500); }
+
 /* ---------- Leadership ---------- */
 .leader-avatar {
   width: 96px; height: 96px;
